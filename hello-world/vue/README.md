@@ -1,6 +1,6 @@
 # Hello World Vue App
 
-This project was bootstrapped with [Create Vue App](https://github.com/vuejs/vue-cli). It utilizes the solution [Dynamsoft Document Viewer](https://www.dynamsoft.com/document-viewer/docs/introduction/) to provide the following functionalities
+This project was bootstrapped with [create-vue](https://github.com/vuejs/create-vue) and Vite. It utilizes the solution [Dynamsoft Document Viewer](https://www.dynamsoft.com/document-viewer/docs/introduction/) to provide the following functionalities
 
 - Viewing and editing images and PDFs
 - PDF annotation
@@ -10,7 +10,7 @@ This project was bootstrapped with [Create Vue App](https://github.com/vuejs/vue
 
 ## Usage
 
-Environment: Node.js v18.14.0
+Environment: Node.js `^20.19.0` or `>=22.12.0`
 
 1. Apply for a [30-day free trial license](https://www.dynamsoft.com/customer/license/trialLicense?product=ddv) of Dynamsoft Document Viewer.
 
