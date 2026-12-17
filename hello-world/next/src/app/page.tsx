@@ -3,7 +3,7 @@ import dynamic from 'next/dynamic'
 
 
 const ViewerComponent = dynamic(
-  () => import("./components/Viewer"),
+  () => import("./viewerComponent/Viewer"),
   {
     ssr: false
   }

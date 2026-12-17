@@ -1,7 +1,9 @@
 <!-- eslint-disable vue/multi-word-component-names -->
 <script setup lang="ts">
-import { onMounted } from 'vue'
+import { onMounted, onUnmounted } from 'vue'
 import { DDV } from 'dynamsoft-document-viewer'
+import { AnnotationPlugin } from "dynamsoft-document-viewer/annotation"
+import { FormPlugin } from "dynamsoft-document-viewer/form"
 import 'dynamsoft-document-viewer/dist/ddv.css'
 
 onMounted(async () => {
@@ -12,15 +14,22 @@ onMounted(async () => {
   // Public trial license which is valid for 24 hours
   // You can request a 30-day trial key from https://www.dynamsoft.com/customer/license/trialLicense?product=ddv&deploymenttype=browser
   DDV.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";
-  DDV.Core.engineResourcePath = "/dynamsoft-document-viewer/dist/engine";
+  DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine";
+  // Use DDV Plugin
+  DDV.use(AnnotationPlugin);
+  DDV.use(FormPlugin);
   // Preload DDV Resource
-  DDV.Core.loadWasm();
   await DDV.Core.init();
   
-  const viewer = new DDV.EditViewer({
+  new DDV.EditViewer({
       container: 'container'
    });
 })
+
+onUnmounted(() => {
+  DDV.unload();
+})
+
 </script>
 
 <template>

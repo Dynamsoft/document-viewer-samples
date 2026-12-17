@@ -10,7 +10,7 @@ This project was bootstrapped with [Create Vite (template React)](https://cn.vit
 
 ## Usage
 
-Environment: Node.js v20.9.0
+Environment: Node.js `^20.19.0` or `>=22.12.0`
 
 1. Apply for a [30-day free trial license](https://www.dynamsoft.com/customer/license/trialLicense?product=ddv&deploymenttype=browser) of Dynamsoft Document Viewer.
 
